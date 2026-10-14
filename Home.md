@@ -13,7 +13,6 @@ ThisIsFine ist ein in **Java mit Swing/AWT** entwickeltes Spiel. Die Codebasis e
 - [[Projektstruktur]] – Ordner, Pakete, Klassen, Architektur und UML-Grundlage
 - [[Codekonvention]] – Vereinbarungen für lesbaren Java-Code
 - [[Spielmechanik]] – Spielablauf, Aufgaben und vorhandene Interaktionen
-- [[Installation-und-Start]] – Entwicklungsumgebung und Einstiegspunkt
 - [[Qualitätssicherung]] – Testplan, Prüfkriterien und bekannte Risiken
 - [[Entwicklungsprozess]] – Issues, Branches, Pull Requests und Reviews
 
